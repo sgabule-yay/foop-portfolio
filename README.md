@@ -57,7 +57,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basic fundamentals of Java programming, including how to write simple programs and use different programming concepts. Despite having little to no background in programming, I realized that I was still capable of creating functional and effective code.
 - **What was hard, and what helped:** (User Input). I initially struggled to familiarize myself with Java syntax and to understand the logic behind writing programs, especially with User Input, since using Scanner for the first time was difficult. Asking for help, collaborating with my classmates during activities, and consistently practicing through the VPLs provided in the courseware helped me improve.
-- **My best program here:** [Samal Day Trip Budget (Hard)]([01-Java-Basics](https://github.com/sgabule-yay/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)))
+- **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/sgabule-yay/foop-portfolio/blob/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20%28Hard%29/Gabule.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
