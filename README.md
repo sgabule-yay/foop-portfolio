@@ -62,7 +62,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [Condo Unit Numbers]([02-Control-Structures](https://github.com/sgabule-yay/foop-portfolio/blob/main/02-Control-Structures/Nested%20Loops/Condo%20Unit%20Numbers/Gabule.java))
+- **My best program here:** [Condo Unit Numbers](https://github.com/sgabule-yay/foop-portfolio/blob/main/02-Control-Structures/Nested%20Loops/Condo%20Unit%20Numbers/Gabule.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
