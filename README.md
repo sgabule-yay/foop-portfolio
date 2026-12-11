@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# Seth Wayde R. Gabule: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> A Grade 12 student passionate about learning more in the world of Computer Science.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Seth**. I am a grade 12 student studying in Ateneo de Davao University SHS, and I am enthusiastic in learning more about programming as a whole. In college, I hope to take the Bachelor of Science in Information Technology (BSIT) course, hopefully becoming an app developer in the near future. 
 
 ---
 
